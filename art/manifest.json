@@ -1,0 +1,110 @@
+{
+  "assets": [
+    {
+      "file": "harbor-island.webp",
+      "width": 720,
+      "height": 1280,
+      "kb": 216.7,
+      "role": "backdrop"
+    },
+    {
+      "file": "outer-shore.webp",
+      "width": 684,
+      "height": 1244,
+      "kb": 205.7,
+      "role": "backdrop"
+    },
+    {
+      "file": "battle-stage.webp",
+      "width": 1200,
+      "height": 675,
+      "kb": 162.9,
+      "role": "backdrop"
+    },
+    {
+      "file": "char-nia.png",
+      "width": 382,
+      "height": 512,
+      "kb": 55.4,
+      "role": "character"
+    },
+    {
+      "file": "char-bram.png",
+      "width": 325,
+      "height": 512,
+      "kb": 55.8,
+      "role": "character"
+    },
+    {
+      "file": "char-sera.png",
+      "width": 314,
+      "height": 512,
+      "kb": 52.1,
+      "role": "character"
+    },
+    {
+      "file": "char-rival.png",
+      "width": 337,
+      "height": 512,
+      "kb": 47.3,
+      "role": "character"
+    },
+    {
+      "file": "enemy-crab.png",
+      "width": 512,
+      "height": 464,
+      "kb": 85.5,
+      "role": "enemy"
+    },
+    {
+      "file": "enemy-serpent.png",
+      "width": 411,
+      "height": 512,
+      "kb": 89.0,
+      "role": "enemy"
+    },
+    {
+      "file": "building-cottage.png",
+      "width": 400,
+      "height": 370,
+      "kb": 61.0,
+      "role": "building"
+    },
+    {
+      "file": "building-lighthouse.png",
+      "width": 203,
+      "height": 400,
+      "kb": 100.8,
+      "role": "building"
+    },
+    {
+      "file": "building-smokehouse.png",
+      "width": 400,
+      "height": 343,
+      "kb": 55.0,
+      "role": "building"
+    },
+    {
+      "file": "building-boatshed.png",
+      "width": 400,
+      "height": 282,
+      "kb": 53.5,
+      "role": "building"
+    },
+    {
+      "file": "building-museum.png",
+      "width": 400,
+      "height": 266,
+      "kb": 50.4,
+      "role": "building"
+    },
+    {
+      "file": "boat-painted.png",
+      "width": 400,
+      "height": 313,
+      "kb": 94.8,
+      "role": "boat"
+    }
+  ],
+  "total_kb": 1385.9
+}
